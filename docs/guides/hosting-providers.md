@@ -35,6 +35,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [Railway](#railway) | PaaS | $5/mo | No | No | Testing / development |
 | [Hostinger](#hostinger) | Managed apps | $5.99/mo (promo) | No | — | Managed AI automation apps |
 | [OpenClaw Launch](#openclawlaunch) | Managed | $6/mo | No | No | AI credits, fast setup |
+| [Zeros Host](#zeros-host) | Managed | £7/mo | No | — | Discord and Telegram assistant, UK, Germany or Canada |
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
 | [OpenClaw Cloud](#openclaw-cloud) | Managed | $19/mo | Free model | Yes | Free trial, own URL |
@@ -273,6 +274,27 @@ Managed OpenClaw with a workspace on top. Each workspace is a standard OpenClaw 
 - **Data**: Notes and agent files are plain `.md`; any note downloads as a file
 - **Hosting**: Germany (netcup, Nuremberg); operated by PIKsolution OÜ, Tallinn, Estonia (EU)
 - **Trade-offs**: Catalog models only, OpenClaw releases arrive after the provider has tested them, no arbitrary packages on the server — see [what differs from self-hosting](https://aplite.ai/docs/openclaw)
+- **Status**: Independent service, not affiliated with the OpenClaw project
+
+### Zeros Host {#zeros-host}
+
+Managed OpenClaw from a small UK game server host. Each assistant runs 24/7 in its own container, and you set it up from a web panel instead of a terminal.
+
+- **URL**: [zerosrp.co.uk/openclaw](https://zerosrp.co.uk/openclaw)
+- **Pricing** (monthly, as of 2026-11-30, [source](https://zerosrp.co.uk/openclaw)):
+
+| Plan | Price | Specs |
+|------|-------|-------|
+| Starter | £7/mo | 3 GB RAM, 10 GB storage |
+| Standard | £9/mo | 4 GB RAM, 15 GB storage |
+| Browser | £13/mo | 6 GB RAM, 20 GB storage, includes Chromium so OpenClaw can browse the web |
+
+- **Channels**: Discord and Telegram (paste the bot token in the panel; set your Discord user ID so only you can DM it, or approve people with a pairing code)
+- **LLM**: BYOK, any model your provider offers, or leave it blank for the provider's default
+- **Local LLMs**: No
+- **Locations**: UK (London), Germany or Canada, picked when you order
+- **Free trial**: No, paid plans only
+- **Payment**: Stripe, monthly, no fixed term
 - **Status**: Independent service, not affiliated with the OpenClaw project
 
 ---
