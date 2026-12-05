@@ -36,6 +36,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [Hostinger](#hostinger) | Managed apps | $5.99/mo (promo) | No | — | Managed AI automation apps |
 | [OpenClaw Launch](#openclawlaunch) | Managed | $6/mo | No | No | AI credits, fast setup |
 | [EasyNode](#easynode) | VPS template | $8.90/mo | Possible | - | Crypto payments, no ID check, Hermes Agent also preinstalled |
+| [Zeros Host](#zeros-host) | Managed | £7/mo | No | — | Discord and Telegram assistant, UK, Germany or Canada |
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
 | [serverserv](#serverserv) | Pre-installed VPS | $8.99 first month, then $17.59/mo ($5.59/mo on 3 years) | Possible (CPU, larger plans) | — | Set up for you, with full root access |
@@ -323,6 +324,26 @@ Managed VPS: Simafri runs the server, and you install OpenClaw yourself with the
 - **Access**: root and SSH access to your own server
 - **LLM**: BYOK; your model provider bills its own usage
 - **Local LLMs**: compact models with Ollama or llama.cpp on the CPU, from Pro 3 per the provider ([source](https://www.simafri.com/en/ai-vps/))
+
+### Zeros Host {#zeros-host}
+
+Managed OpenClaw from a small UK game server host. Each assistant runs 24/7 in its own container, and you set it up from a web panel instead of a terminal.
+
+- **URL**: [zerosrp.co.uk/openclaw](https://zerosrp.co.uk/openclaw)
+- **Pricing** (monthly, as of 2026-11-30, [source](https://zerosrp.co.uk/openclaw)):
+
+| Plan | Price | Specs |
+|------|-------|-------|
+| Starter | £7/mo | 3 GB RAM, 10 GB storage |
+| Standard | £9/mo | 4 GB RAM, 15 GB storage |
+| Browser | £13/mo | 6 GB RAM, 20 GB storage, includes Chromium so OpenClaw can browse the web |
+
+- **Channels**: Discord and Telegram (paste the bot token in the panel; set your Discord user ID so only you can DM it, or approve people with a pairing code)
+- **LLM**: BYOK, any model your provider offers, or leave it blank for the provider's default
+- **Local LLMs**: No
+- **Locations**: UK (London), Germany or Canada, picked when you order
+- **Free trial**: No, paid plans only
+- **Payment**: Stripe, monthly, no fixed term
 - **Status**: Independent service, not affiliated with the OpenClaw project
 
 ---
