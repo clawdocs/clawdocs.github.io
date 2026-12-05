@@ -40,6 +40,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
 | [serverserv](#serverserv) | Pre-installed VPS | $8.99 first month, then $17.59/mo ($5.59/mo on 3 years) | Possible (CPU, larger plans) | — | Set up for you, with full root access |
+| [HostYourBot](#hostyourbot) | Managed | $15.99/mo (plans from $8.99) | No | — | A private server per agent, bring your own key |
 | [OpenClaw Cloud](#openclaw-cloud) | Managed | $19/mo | Free model | Yes | Free trial, own URL |
 | [RoamerHost](#roamerhost) | Managed | NT$599/mo (≈$18) | No | — | Taiwan, Traditional Chinese support, model usage on Advanced |
 | [ClawHosters](#clawhosters) | Managed VPS | €19/mo | — | Yes | GDPR, German servers |
@@ -344,6 +345,19 @@ Managed OpenClaw from a small UK game server host. Each assistant runs 24/7 in i
 - **Locations**: UK (London), Germany or Canada, picked when you order
 - **Free trial**: No, paid plans only
 - **Payment**: Stripe, monthly, no fixed term
+
+### HostYourBot {#hostyourbot}
+
+Managed hosting that installs OpenClaw on a private Linux server of your own and keeps it running. The same plans also run Hermes Agent and other open-source agents.
+
+- **URL**: [hostyourbot.com/agents/openclaw](https://hostyourbot.com/agents/openclaw/)
+- **Price** (as of 2026-12-04, [source](https://hostyourbot.com/pricing/)): OpenClaw runs on Plus at $15.99/month (2 vCPU, 4 GB RAM, 30 GB NVMe) or Pro at $27.99/month (4 vCPU, 8 GB RAM, 50 GB NVMe). Plans start at $8.99/month (Starter) for lighter agents. Prices in US dollars, billed monthly or yearly (two months free on a year), cancel any month, 7-day refund on a first order. 5% VAT is added for customers in the UAE and the other GCC countries only
+- **Setup**: The agent is installed on your server before you sign in; you paste your model API key and connect a chat app on a setup page, with no terminal needed
+- **Channels**: Telegram, Discord, a Slack workspace and WhatsApp (WhatsApp connects through an unofficial bridge). In a Discord server, a Slack workspace or a group chat, the agent answers nobody until you allow people over SSH
+- **Models**: Bring your own key from OpenAI, Anthropic, Google, OpenRouter or another OpenAI-compatible provider; the provider bills you for what the agent uses, and plans carry no bundled credits
+- **Features** (provider's own claims): the key is tested with one small call before it is saved; model keys and chat tokens are kept on your server; a monitor restarts the agent if it stops; agent updates in one click from a status screen; nightly backups of the whole server, kept off the server for 7 days; a dedicated IPv4 address and root access; support by ticket, answered by people
+- **Local LLMs**: No; the model runs at your provider, so the server has no graphics card
+- **Company**: Operated by Digital Gratified FZ-LLC, Ras Al Khaimah, United Arab Emirates
 - **Status**: Independent service, not affiliated with the OpenClaw project
 
 ---
