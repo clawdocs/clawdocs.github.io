@@ -38,6 +38,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [EasyNode](#easynode) | VPS template | $8.90/mo | Possible | - | Crypto payments, no ID check, Hermes Agent also preinstalled |
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
+| [serverserv](#serverserv) | Pre-installed VPS | $8.99 first month, then $17.59/mo ($5.59/mo on 3 years) | Possible (CPU, larger plans) | — | Set up for you, with full root access |
 | [OpenClaw Cloud](#openclaw-cloud) | Managed | $19/mo | Free model | Yes | Free trial, own URL |
 | [RoamerHost](#roamerhost) | Managed | NT$599/mo (≈$18) | No | — | Taiwan, Traditional Chinese support, model usage on Advanced |
 | [ClawHosters](#clawhosters) | Managed VPS | €19/mo | — | Yes | GDPR, German servers |
@@ -424,6 +425,14 @@ VPS with OpenClaw preinstalled behind a password-protected dashboard, paid in cr
 - **Features**: OpenClaw installed at no extra cost, dashboard behind a login, full root access, DDoS protection
 - **Payment**: Crypto (via Cryptomus), card (Stripe), account balance; no identity verification
 - **Also offers**: Hermes Agent preinstalled on the same plans ([easy-node.xyz/vps/hermes-agent](https://easy-node.xyz/vps/hermes-agent/)); not OpenClaw
+
+### serverserv {#serverserv}
+
+- **URL**: [serverserv.com/openclaw-hosting.html](https://serverserv.com/openclaw-hosting.html)
+- **Price** (as of 2026-11-11): OpenClaw Starter (2 vCPU, 4 GB RAM, 50 GB NVMe) $8.99 for the first month then $17.59/month, or $5.59/month on a 3-year term renewing at $10.39/month; larger plans up to 18 vCPU and 96 GB RAM
+- **Features**: OpenClaw pre-installed and configured on a KVM VPS with full root access; the first agent task is set up with the customer; bring your own model key or subscription
+- **Locations**: North America
+- **Refund**: 14 days on a first order
 
 ### BoostedHost {#boostedhost}
 
