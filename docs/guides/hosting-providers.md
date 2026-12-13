@@ -55,6 +55,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [MoltBotHost](#moltbothost) | BYOS Managed | $29/mo | Yes (GPU) | Partial | Bring your own server |
 | [Heyron](#heyron) | Managed | $49/mo (model usage included) | No | — | Solo founders; includes a founder community |
 | [Simafri](#simafri) | Managed VPS | US$33.99/mo excl. tax | Small models (CPU) | Not stated | Managed server, tested Docker guide |
+| [OpenOrange](#openorange) | Managed (teams) | Free trial, then prepaid | — | — | Teams; OpenClaw and Hermes Agent, one machine per agent |
 | [SEAOTTER](#seaotter) | Managed Hermes, **not OpenClaw** | $99/mo | No | — | Hermes Agent only |
 
 :::warning
@@ -358,6 +359,19 @@ Managed hosting that installs OpenClaw on a private Linux server of your own and
 - **Features** (provider's own claims): the key is tested with one small call before it is saved; model keys and chat tokens are kept on your server; a monitor restarts the agent if it stops; agent updates in one click from a status screen; nightly backups of the whole server, kept off the server for 7 days; a dedicated IPv4 address and root access; support by ticket, answered by people
 - **Local LLMs**: No; the model runs at your provider, so the server has no graphics card
 - **Company**: Operated by Digital Gratified FZ-LLC, Ras Al Khaimah, United Arab Emirates
+- **Status**: Independent service, not affiliated with the OpenClaw project
+
+### OpenOrange {#openorange}
+
+Managed OpenClaw and Hermes Agent for teams. Each customer gets a Sunport, a private AI workspace on its own virtual server, and each managed OpenClaw or Hermes agent runs on its own machine with its own browser.
+
+- **URL**: [openorange.ai/openclaw-runtime](https://openorange.ai/openclaw-runtime/)
+- **Price** (as of 2026-12-13, [source](https://openorange.ai/pricing/)): free trial after a no-charge account check (GitHub, Apple, X or a card); after that, one prepaid balance pays for the models and services OpenOrange provides, and calls on your own model keys cost nothing on OpenOrange
+- **Agents**: OpenClaw and [Hermes Agent](https://openorange.ai/hermes-agent-hosting/), plus coding agents such as Codex, Claude Agent, Gemini CLI, OpenCode and Pi
+- **Team**: invite people as administrators or users, give each agent an owner, and cap what each person and agent may spend
+- **Channels**: the dashboard, plus Telegram, Slack, Microsoft Teams and Mattermost (direct messages and group chats) for OpenClaw and Hermes agents
+- **Models**: models by OpenAI, Anthropic, Google and more, or your own keys
+- **Features** (provider's own claims): Clem, an AI admin, sets up agents and invites people from chat; an existing OpenClaw server can become a managed agent with one command and be handed back later
 - **Status**: Independent service, not affiliated with the OpenClaw project
 
 ---
