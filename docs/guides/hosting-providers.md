@@ -202,7 +202,7 @@ GDPR-compliant managed hosting on German VPS infrastructure.
 Managed hosting on a dedicated EU server for each customer, with OpenClaw or Hermes Agent installed on the same plans and prices.
 
 - **URL**: [oneclickclaw.io/openclaw](https://oneclickclaw.io/openclaw)
-- **Pricing** (regular prices, as of 2026-10-18, [source](https://oneclickclaw.io/openclaw)):
+- **Pricing** (regular prices, as of 2026-12-18, [source](https://oneclickclaw.io/plans)):
 
 | Plan | Monthly | Annual | Specs |
 |------|---------|--------|-------|
@@ -210,17 +210,17 @@ Managed hosting on a dedicated EU server for each customer, with OpenClaw or Her
 | Hobbyist | €25.99/mo | €251.88/yr | 4 vCPU, 8 GB RAM, 25 GB NVMe SSD |
 | Pro | €49.99/mo | €479.88/yr | 8 vCPU, 16 GB RAM, 40 GB NVMe SSD |
 
-- **Free trial**: 7 days on a dedicated Starter server, sign in with a Google account, no credit card. The trial server and its data are removed at the end of day 7 unless a payment method is added
-- **Setup**: Under 10 minutes for OpenClaw; the terminal and server setup are handled for you
+- **Free trial**: 7 days on a dedicated Starter server, sign in with a Google account, no credit card. At the end of day 7 the server is paused and kept with its data for 3 more days, then removed. Paying in those 3 days switches the same server back on
+- **Setup**: Live in about 15 minutes; the terminal and server setup are handled for you
 - **Infrastructure**: Dedicated single-tenant VPS on Webdock in Denmark (EU), AMD EPYC processors
 - **Channels**: Telegram, WhatsApp, Discord, Web Chat and more (20+ channels)
-- **LLM**: BYOK from 25+ providers, or sign in with a ChatGPT or Grok subscription (Hermes Agent also accepts Nous Portal and MiniMax). AI usage is billed by your own provider
+- **LLM**: BYOK from 25+ providers, or sign in with a ChatGPT, SuperGrok or X Premium+ subscription (Hermes Agent also accepts Nous Portal and MiniMax). AI usage is billed by your own provider
 - **Local LLMs**: Ollama on the Hobbyist and Pro plans
 - **Features**: SSL and custom domain, firewall, daily and weekly snapshots, DDoS protection, 24/7 health monitoring, auto-updates with version pinning, optional SSH access
 - **Payment**: Stripe in EUR (Visa, Mastercard, American Express, SEPA Direct Debit), monthly or annual, cancel any time
 - **GDPR**: Servers in Denmark, operated from Greece (EU)
 - **Hermes Agent**: Same plans and prices at [oneclickclaw.io/hermes](https://oneclickclaw.io/hermes)
-- **Temporary promotion**: on 2026-10-18 the site's page title advertised a "Halloween Sale from €9.99". The page text does not state the sale's terms or end date, and the regular prices above are unchanged, so the table keeps them.
+- **Temporary promotion**: Christmas Sale, 30% off the first month on every monthly plan until 6 January 2027, applied at checkout (as stated on the plans page on 2026-12-18). The regular prices above are unchanged, so the table keeps them.
 
 ### ClawBook.io {#clawbookio}
 
