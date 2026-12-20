@@ -37,6 +37,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [OpenClaw Launch](#openclawlaunch) | Managed | $6/mo | No | No | AI credits, fast setup |
 | [EasyNode](#easynode) | VPS template | $8.90/mo | Possible | - | Crypto payments, no ID check, Hermes Agent also preinstalled |
 | [Zeros Host](#zeros-host) | Managed | £7/mo | No | — | Discord and Telegram assistant, UK, Germany or Canada |
+| [ServerExpress](#serverexpress) | Managed (own server) | £9.99/mo | Possible (CPU, larger plans) | Yes (UK company, EU servers) | No management fee, nightly backups, crypto accepted |
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
 | [serverserv](#serverserv) | Pre-installed VPS | $8.99 first month, then $17.59/mo ($5.59/mo on 3 years) | Possible (CPU, larger plans) | — | Set up for you, with full root access |
@@ -345,6 +346,30 @@ Managed OpenClaw from a small UK game server host. Each assistant runs 24/7 in i
 - **Locations**: UK (London), Germany or Canada, picked when you order
 - **Free trial**: No, paid plans only
 - **Payment**: Stripe, monthly, no fixed term
+
+### ServerExpress {#serverexpress}
+
+Managed OpenClaw from a UK cloud host. Each agent gets a server of its own behind HTTPS and a password; the host installs it, updates it weekly and backs it up nightly. You pay the server's price, with no management fee on top.
+
+- **URL**: [server.express/vps/openclaw-hosting](https://server.express/vps/openclaw-hosting)
+- **Pricing** (monthly, as of 2026-12-20, [source](https://server.express/vps/openclaw-hosting)):
+
+| Plan | Price | Specs |
+|------|-------|-------|
+| Professional | £9.99/mo | 2 vCPU, 4 GB RAM, 50 GB disk |
+| Business | £15.49/mo | 4 vCPU, 8 GB RAM, 80 GB disk |
+| Premium | £24.99/mo | 8 vCPU, 16 GB RAM, 160 GB disk |
+| Elite | £39.99/mo | 16 vCPU, 32 GB RAM, 250 GB disk |
+| Ultimate | £64.99/mo | 24 vCPU, 64 GB RAM, 500 GB disk |
+
+- **Setup**: Pick a location, size and domain, point an A record at the server, then sign in (user `admin`, password supplied). OpenClaw's own port is never exposed
+- **Included** (provider's own claims): HTTPS on your domain, weekly OpenClaw and OS updates, nightly backups with the last seven kept, monitoring, resize or cancel from the portal
+- **Not included**: SSH or root on the managed tier. For root, the same plans deploy OpenClaw as an ordinary one-click app at the same price
+- **LLM**: BYOK
+- **Local LLMs**: Not advertised; servers are CPU only, so only small models on the larger plans
+- **Locations**: Amsterdam or Stockholm, picked when you order
+- **Payment**: Billed hourly or monthly from account balance; crypto accepted
+- **Company**: Miteflux Technologies Ltd, England and Wales, company number 16284524
 
 ### HostYourBot {#hostyourbot}
 
