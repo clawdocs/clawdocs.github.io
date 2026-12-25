@@ -37,6 +37,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [OpenClaw Launch](#openclawlaunch) | Managed | $6/mo | No | No | AI credits, fast setup |
 | [EasyNode](#easynode) | VPS template | $8.90/mo | Possible | - | Crypto payments, no ID check, Hermes Agent also preinstalled |
 | [Zeros Host](#zeros-host) | Managed | £7/mo | No | — | Discord and Telegram assistant, UK, Germany or Canada |
+| [MoltsHost](#moltshost) | Managed | $9.95/mo | — | — | One agent in its own virtual machine |
 | [MyClaw.ai](#myclawai) | Managed | $19/mo | No | Partial | Dedicated managed, also Hermes/Claude Code |
 | [OneClickClaw.io](#oneclickclaw) | Managed VPS | €14.99/mo | Yes (Hobbyist, Pro) | Yes | OpenClaw or Hermes Agent, 7-day free trial |
 | [serverserv](#serverserv) | Pre-installed VPS | $8.99 first month, then $17.59/mo ($5.59/mo on 3 years) | Possible (CPU, larger plans) | — | Set up for you, with full root access |
@@ -359,6 +360,15 @@ Managed hosting that installs OpenClaw on a private Linux server of your own and
 - **Local LLMs**: No; the model runs at your provider, so the server has no graphics card
 - **Company**: Operated by Digital Gratified FZ-LLC, Ras Al Khaimah, United Arab Emirates
 - **Status**: Independent service, not affiliated with the OpenClaw project
+
+### MoltsHost {#moltshost}
+
+One always-on OpenClaw agent in its own virtual machine.
+
+- **URL**: [moltshost.com/agents](https://moltshost.com/agents)
+- **Price** (as of 2026-12-25): $9.95/month, same price on renewal. Model use is billed by your model provider
+- **Setup**: one-click install from the dashboard, or by an AI coding tool over MCP
+- **Features**: 4 GB RAM, 40 GB disk, SSL, nightly backups with 1-click restore, US East or US West
 
 ---
 
