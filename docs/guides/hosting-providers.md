@@ -33,6 +33,7 @@ Prices are entry prices as of 2026-10-18, from each provider's site. Promotional
 | [Alibaba Cloud](#alibaba-cloud) | VPS template | $4/mo | No (Qwen via API) | No | Asia-Pacific, Qwen models |
 | [Contabo](#contabo) | VPS template | €4.50/mo | Possible | Partial | Global budget VPS |
 | [Railway](#railway) | PaaS | $5/mo | No | No | Testing / development |
+| [PlayNHost](#playnhost) | Managed | $5.49/mo | No | — | OpenClaw, Hermes Agent or nanobot in Telegram or Discord, bring your own key |
 | [Hostinger](#hostinger) | Managed apps | $5.99/mo (promo) | No | — | Managed AI automation apps |
 | [OpenClaw Launch](#openclawlaunch) | Managed | $6/mo | No | No | AI credits, fast setup |
 | [EasyNode](#easynode) | VPS template | $8.90/mo | Possible | - | Crypto payments, no ID check, Hermes Agent also preinstalled |
@@ -358,6 +359,29 @@ Managed hosting that installs OpenClaw on a private Linux server of your own and
 - **Features** (provider's own claims): the key is tested with one small call before it is saved; model keys and chat tokens are kept on your server; a monitor restarts the agent if it stops; agent updates in one click from a status screen; nightly backups of the whole server, kept off the server for 7 days; a dedicated IPv4 address and root access; support by ticket, answered by people
 - **Local LLMs**: No; the model runs at your provider, so the server has no graphics card
 - **Company**: Operated by Digital Gratified FZ-LLC, Ras Al Khaimah, United Arab Emirates
+- **Status**: Independent service, not affiliated with the OpenClaw project
+
+### PlayNHost {#playnhost}
+
+Managed OpenClaw from a UK-registered hosting company that also hosts game servers and bots. You set the agent up in a web panel and talk to it in Telegram or Discord. The same plans also run Hermes Agent and nanobot.
+
+- **URL**: [playnhost.com/openclaw-hosting](https://playnhost.com/openclaw-hosting/)
+- **Pricing** (monthly, as of 2026-12-26, [source](https://playnhost.com/openclaw-hosting/)):
+
+| Plan | Price | Specs |
+|------|-------|-------|
+| PLUS | $5.49/mo | 2 GB RAM, 150% CPU, 12 GB storage |
+| PRO | $9.99/mo | 4 GB RAM, 200% CPU, 20 GB storage |
+| MAX | $17.99/mo | 8 GB RAM, 300% CPU, 40 GB storage |
+
+- **Setup**: Paste an AI provider key, a bot token and your user ID in the panel, then press Start. No Docker or SSH
+- **Channels**: Telegram and Discord. WhatsApp is not offered
+- **LLM**: BYOK (OpenAI, Anthropic, Google Gemini, xAI or OpenRouter); your provider bills usage
+- **Local LLMs**: No
+- **Features** (provider's own claims): newest OpenClaw at every start, restart if it stops, three backups, answers only the user IDs you enter
+- **Limits**: no OpenClaw web dashboard and no browser automation
+- **Locations**: Europe or North America, picked when you order
+- **Free trial**: No; 72-hour money-back guarantee on a first order
 - **Status**: Independent service, not affiliated with the OpenClaw project
 
 ---
